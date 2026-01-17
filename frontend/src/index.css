@@ -1,0 +1,11 @@
+@import "./styles/general.css";
+@import "./App.css";
+
+/* Tailwind entry + global imports
+	- Tailwind directives were here originally; keep them after imports to satisfy PostCSS @import ordering.
+*/
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Add any global overrides below */
